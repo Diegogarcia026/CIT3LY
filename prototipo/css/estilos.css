@@ -1,0 +1,62 @@
+/* CIT3LY - Prototipo */
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f5f9;
+  color: #222;
+  margin: 0;
+}
+
+header {
+  background: #1f3a5f;
+  color: white;
+  padding: 16px;
+  text-align: center;
+}
+header h1 { margin: 0; }
+header p { margin: 4px 0; }
+.aviso { font-size: 12px; color: #ffd27a; }
+
+#barraUsuario {
+  background: #dce6f2;
+  padding: 8px 16px;
+  text-align: right;
+}
+
+section { max-width: 900px; margin: 0 auto; padding: 10px; }
+
+.tarjeta {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+.tarjeta h2 { margin-top: 0; color: #1f3a5f; font-size: 18px; }
+
+input, select, button {
+  padding: 8px;
+  margin: 4px 4px 4px 0;
+  border: 1px solid #aab;
+  border-radius: 4px;
+  font-size: 14px;
+}
+button { background: #1f3a5f; color: white; border: none; cursor: pointer; }
+button:hover { background: #2d5487; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; }
+th, td { border-bottom: 1px solid #dde; padding: 6px; text-align: left; }
+th { background: #dce6f2; }
+td button { padding: 4px 6px; font-size: 12px; }
+
+.mensaje { font-weight: bold; }
+.error { color: #b00020; }
+.ok { color: #1b7a3a; }
+.nota { font-size: 12px; color: #666; }
+
+footer { text-align: center; padding: 20px; }
+
+/* RNF-01: en celular los campos ocupan todo el ancho */
+@media (max-width: 600px) {
+  input, select, button { width: 100%; box-sizing: border-box; }
+  table { font-size: 12px; }
+}
