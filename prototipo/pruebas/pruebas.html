@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CIT3LY - Pruebas de reglas</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>CIT3LY · Pruebas automaticas</h1>
+    <p>Reglas de negocio RN-01 a RN-05 (js/reglas.js)</p>
+  </header>
+  <section>
+    <div class="tarjeta">
+      <p id="resumen" class="mensaje"></p>
+      <table>
+        <thead><tr><th>ID</th><th>Regla</th><th>Caso</th><th>Esperado</th><th>Obtenido</th><th>Resultado</th></tr></thead>
+        <tbody id="tablaPruebas"></tbody>
+      </table>
+      <p class="nota">CP-01, CP-02, CP-09 y CP-10 se prueban a mano en index.html.</p>
+    </div>
+  </section>
+  <script src="../js/reglas.js"></script>
+  <script src="pruebas.js"></script>
+</body>
+</html>
